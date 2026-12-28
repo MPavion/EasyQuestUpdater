@@ -131,3 +131,7 @@ EasyQuestUpdater installs firmware via **ADB sideload**, which is an unofficial 
 - ADB (see setup above)
 - Meta Quest headset (Quest 2, 3, Pro, or later) with Developer Mode enabled
 - USB cable (use the one that came with your Quest)
+
+## Spec
+
+SPEC.md is the project's spec. Update it, and its Last updated date, in the same pull request as any change to what the project does, how it runs, its limits or what's next.
